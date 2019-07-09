@@ -7,7 +7,7 @@ Classes are at the core of Object Orientated programming. A class is a blueprint
 
 An object is created from a class when the properties are given particular values.
 
-For example a class may be ''dogs'', which defines the properties that all dogs will have. For example, all dogs will have a '''name''' (a String), a '''breed''' (a String) and a '''height'''(a Number); and may have associated methods '''run()''' and '''eat()'''. This is the abstract definition of all dogs. A instance of the dogs class, a particular dog, is created when when these properties are given values.
+For example a class may be ''dogs'', which defines the properties that all dogs will have. For example, all dogs will have a '''name''' (a String), a '''breed''' (a String) and a '''weight'''(a Number); and may have associated methods '''run()''' and '''eat()'''. This is the abstract definition of all dogs. A instance of the dogs class, a particular dog, is created when when these properties are given values.
 
 [[images/DogClass.png]]
 [[images/DogObject.png]]
