@@ -1,6 +1,6 @@
 The design of Experiment is a systematic numerical experiment method aims at analysing the outcome of the model by changing the values of the input factors. The purposed of such analysis is to identify the the relationship between input factors and the output(s). 
 
-[File:DesignOfExperimentIntro.png]
+![](https://cossan.co.uk/wiki/images/thumb/f/f9/DesignOfExperimentIntro.png/900px-DesignOfExperimentIntro.png)
 
 The analysis is controlled by the object [[DesignOfExperiment]] that allows to define different design of experiment strategies. 
 === What do I need to perform a Design of Experiment Analysis? ===
