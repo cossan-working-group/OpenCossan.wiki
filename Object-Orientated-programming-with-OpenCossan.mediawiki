@@ -1,5 +1,5 @@
 OpenCossan uses MATLABs object orientated programming capabilities for the storage and manipulation of its data. Object Orientated programming is a style of programming which is based on the creation of objects, a collection of properties which stores data, and methods, functions associated with the object that operate on it's properties.
 
-Classes are at the core of Object Orientated programming. A class is a blueprint for a object, and defines how particular objects may be created and what the properties of particular objects are. An object is created as an instance of a class when the properties of the class are given particular values.
+Classes are at the core of Object Orientated programming. A class is a blueprint for a object, and defines how particular objects may be created and what the properties of particular objects are.
 
-For example a class may be _dogs_, which defines the properties of all dogs 
+For example a class may be ''dogs'', which defines the properties that all dogs will have. For example, all dogs will have a '''name''' (a String), a '''breed''' (a String) and a '''height'''(a Number); and may have associated methods '''run()''' and '''eat()''' This is the abstract definition of all dogs. A instance of the dogs class, a particular dog, is created when when these properties are given values.
