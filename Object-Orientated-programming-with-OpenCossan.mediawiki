@@ -11,3 +11,38 @@ For example a class may be ''dogs'', which defines the properties that all dogs 
 
 [[images/DogClass.png]]
 [[images/DogObject.png]]
+
+Objects can be manipulated in code like usual variables.
+
+
+OpenCossan uses objects to define it's variables. Take for example the random variable object:
+
+<code>Rv1 =  RandomVariable('Sdescription','my first random variable','Sdistribution','normal', 'mean',10, 'std',2);  </code>
+
+This is the constructor for the RandomVariable class, which defines the properties of this particular random variable. The above command creates a normal random variable with mean 10 and standard deviation 2, and gives it a description "my first random variable". OpenCossan uses keywords in the definition of its objects, for example 'mean' tells the function that the next argument passed with be the value of the mean, 10. OpenCossan uses a particular naming convention for its keywords. For example the S in-front of 'Sdescription' tells the constructor that the argument is a string. Objects may also have other objects as properties! In OpenCossan, if an object is passed to the constructor, the keyword argument must begin with an 'X'. A list of the cossan naming convention may be found at the end of this page.
+
+
+== Naming Convention for OpenCossan constructors  ==
+
+*A – anonymous function / function handle
+*C – cell array 
+*CS - cell array of strings 
+*CX - cell array of COSSAN-X objects 
+*CCX - cell array of cell arrays of COSSAN-X objects. REQUIRED by GUI-ENGINE integration 
+*H – Figure handle 
+*L – logical variable (true or false) 
+*M – matrix (e.g. Mcorr ... correlation matrix); also if the data structure can be a matrix or a vector (sometimes the case) 
+*N – indicates length of some list (e.g. Nsim ... # of simulations, Nvars ... # of variables) '''Integer &gt;=0''' 
+*P - Polymorphic object/data structure 
+*S – string 
+*T – structure <br> 
+*V – vector 
+*X – COSSAN-X objects (e.g. 'Evaluator' or 'ProbabilisticModel')
+
+if a variable does not start with any of the above letter it means that is a scalar!
+
+== See Also  ==
+
+[https://www.mathworks.com/discovery/object-oriented-programming.html|Object Orientated programming in matlab]
+
+ 
